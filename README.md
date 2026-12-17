@@ -1,44 +1,41 @@
-# 👋 Hi, I'm Iman
+# Hi, I'm Iman 👋
 
-I'm a **Frontend Developer** passionate about building modern, responsive, and user-friendly web applications. I focus on creating clean, maintainable, and scalable frontend solutions with an emphasis on performance, accessibility, and great user experiences.
+I'm a Front-End Developer based in Germany.
 
-I enjoy solving complex UI challenges, exploring modern frontend technologies, and transforming ideas into beautiful, functional, and efficient web applications.
+I work with React, Next.js, Vue.js, Nuxt.js, JavaScript, and TypeScript to build responsive and maintainable web applications.
 
-## 💻 Skills & Technologies
+Most of my freelance work involves building the frontend from the ground up — project structure, responsive pages, reusable components, API integration, state management, and frontend performance.
 
-- **Frontend Development:** React.js, Vue.js, JavaScript
-- **Web Technologies:** HTML5, CSS3, Responsive Web Design
-- **UI Development:** Component-Based Architecture, Reusable Components, UI/UX Implementation
-- **Styling:** CSS, Modern Layout Techniques, Responsive Design
-- **JavaScript:** ES6+, DOM Manipulation, Asynchronous Programming
-- **Frontend Architecture:** Clean Code, Design Patterns, Maintainable Code
-- **Development Tools:** Git, GitHub, Browser DevTools, Debugging, Testing
-- **AI-Assisted Development:** AI-powered coding tools and modern development workflows
+## Tech Stack
 
-## 🚀 Areas of Interest
+**Frontend:** React, Next.js, Vue.js, Nuxt.js, JavaScript, TypeScript
 
-- Building modern and responsive web applications
-- Developing interactive user interfaces
-- Creating reusable and scalable frontend components
-- Improving website performance and user experience
-- Applying clean code and software engineering principles
-- Exploring modern JavaScript frameworks and frontend technologies
-- Working with AI-powered development tools
+**Styling:** Tailwind CSS, CSS Modules, Bootstrap, Material UI
 
-## 📂 Projects
+**State & Data:** Redux, Zustand, Context API, REST API, GraphQL, Axios, WebSocket
 
-Explore my repositories to discover my projects, frontend skills, and coding approach.
+**Tools:** Git, GitHub, GitLab, Docker, ESLint, CI/CD
 
-🔗 [Browse My Repositories](https://github.com/iman3212?tab=repositories)
+## What I Work On
 
-## 📊 GitHub Stats
+- Frontend web applications
+- Admin panels and dashboards
+- E-commerce interfaces
+- Responsive websites
+- API integration
+- Figma to frontend implementation
+- Frontend performance
+- Design systems
+- RTL and LTR interfaces
 
-## 🤝 Let's Connect
+## Selected Projects
 
-I'm always open to learning, collaborating, and working on exciting frontend projects.
+- Modern Admin Panel
+- Gaming Website
+- E-Commerce Vue
+- React Movie Catalog
+- Vue Notes App
 
-Feel free to explore my work and connect with me!
+## Let's Connect
 
----
-
-*Building beautiful web experiences with clean code and modern frontend technologies.*
+I'm open to freelance frontend projects, remote collaboration, and long-term opportunities.
